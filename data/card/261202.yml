@@ -1,0 +1,196 @@
+about:
+  description: ""
+  license: GPL-2.0
+  homepage: http://en.wikipedia.org/wiki/Util-linux
+  head: 902c296
+  archived: false
+  latestVersion: ""
+  latestRelease: ""
+  latestPrerelease: ""
+  collectedAt: 2026-12-02T21:34:26Z
+timeline:
+  created: 2011-09-07
+  lastCommit: 2026-12-01
+  lastVersion: 
+  lastRelease: 
+  lastPrerelease: 
+popularity:
+  star: 3268
+  watcher: 100
+  fork: 1444
+  release: 0
+  contributor: 883
+  pullRequest: 2986
+  issue: 1754
+language:
+  C: 6837608
+  Shell: 1142642
+  C++: 226188
+  Meson: 186077
+  M4: 159896
+  Berry: 84419
+  Yacc: 47152
+  Makefile: 33234
+  Python: 8511
+  Ruby: 2719
+  Lex: 1785
+  Perl: 528
+totalBytes: 8730759
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 0
+    mergedPR: 34
+    openPR: 13
+    closedIssue: 10
+    openIssue: 2
+    commit: 107
+  last60d:
+    since: 2026-10-03
+    release: 0
+    mergedPR: 90
+    openPR: 24
+    closedIssue: 18
+    openIssue: 7
+    commit: 275
+  last90d:
+    since: 2026-09-03
+    release: 0
+    mergedPR: 126
+    openPR: 27
+    closedIssue: 29
+    openIssue: 8
+    commit: 372
+  last180d:
+    since: 2026-06-05
+    release: 0
+    mergedPR: 254
+    openPR: 33
+    closedIssue: 57
+    openIssue: 17
+    commit: 782
+  last360d:
+    since: 2025-12-07
+    release: 0
+    mergedPR: 597
+    openPR: 39
+    closedIssue: 129
+    openIssue: 46
+    commit: 2067
+  last720d:
+    since: 2024-12-12
+    release: 0
+    mergedPR: 916
+    openPR: 42
+    closedIssue: 256
+    openIssue: 105
+    commit: 3462
+total:
+  release: 0
+  mergedPR: 2423
+  openPR: 54
+  closedIssue: 1372
+  openIssue: 382
+  commit: 23599
+---
+path: /home/runner/.x-repo/github.com/util-linux/util-linux
+collectedAt: 2026-12-02T21:35:24Z
+loc:
+  C:
+    code: 181545
+    comments: 32628
+    blanks: 34544
+    files: 485
+  Bash:
+    code: 20637
+    comments: 7253
+    blanks: 6649
+    files: 452
+  AsciiDoc:
+    code: 14388
+    comments: 1659
+    blanks: 6874
+    files: 170
+  CHeader:
+    code: 13678
+    comments: 5014
+    blanks: 3127
+    files: 138
+  Meson:
+    code: 6389
+    comments: 45
+    blanks: 698
+    files: 29
+  Automake:
+    code: 4191
+    comments: 283
+    blanks: 749
+    files: 46
+  Sh:
+    code: 3471
+    comments: 667
+    blanks: 782
+    files: 38
+  Autoconf:
+    code: 2594
+    comments: 351
+    blanks: 514
+    files: 24
+  Happy:
+    code: 1692
+    comments: 0
+    blanks: 196
+    files: 2
+  Xml:
+    code: 455
+    comments: 0
+    blanks: 15
+    files: 5
+  Python:
+    code: 316
+    comments: 10
+    blanks: 72
+    files: 4
+  ForgeConfig:
+    code: 171
+    comments: 0
+    blanks: 15
+    files: 1
+  Bitbake:
+    code: 81
+    comments: 0
+    blanks: 21
+    files: 25
+  Ruby:
+    code: 75
+    comments: 4
+    blanks: 16
+    files: 2
+  Perl:
+    code: 15
+    comments: 4
+    blanks: 5
+    files: 1
+  Sql:
+    code: 9
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 575
+    blanks: 273
+    files: 11
+  Text:
+    code: 0
+    comments: 1890
+    blanks: 232
+    files: 8
+total:
+  code: 249909
+  comments: 50387
+  blanks: 54791
+  files: 1442
+---
+
+---
