@@ -40,12 +40,12 @@ Total: **250,371** lines of code across **1278** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 35 | 12 | 9 | 3 | 127 |
-| last60d | 2026-10-06 | 0 | 92 | 22 | 18 | 7 | 297 |
-| 90d | 2026-09-06 | 0 | 133 | 25 | 27 | 9 | 394 |
-| last180d | 2026-06-08 | 0 | 260 | 31 | 57 | 18 | 804 |
-| 360d | 2025-12-10 | 0 | 603 | 37 | 129 | 46 | 2089 |
-| last720d | 2024-12-15 | 0 | 922 | 39 | 256 | 105 | 3478 |
+| 30d | 2026-11-06 | 0 | 33 | 12 | 9 | 3 | 96 |
+| last60d | 2026-10-07 | 0 | 90 | 21 | 18 | 7 | 250 |
+| 90d | 2026-09-07 | 0 | 133 | 25 | 26 | 9 | 358 |
+| last180d | 2026-06-09 | 0 | 256 | 31 | 57 | 18 | 766 |
+| 360d | 2025-12-11 | 0 | 601 | 37 | 129 | 46 | 2070 |
+| last720d | 2024-12-16 | 0 | 922 | 39 | 256 | 105 | 3478 |
 
 ## Improve this data
 
@@ -56,4 +56,4 @@ Install metadata for util-linux lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:34:15Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:21:17Z._
