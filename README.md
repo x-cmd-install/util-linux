@@ -12,15 +12,15 @@ x install util-linux
 
 ## Code insight
 
-Total: **250,757** lines of code across **1280** files in the top 5 languages.
+Total: **250,943** lines of code across **1281** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 182,239 | 32,787 | 34,652 | 487 |
-| Bash | 20,928 | 7,375 | 6,729 | 456 |
+| C | 182,356 | 32,802 | 34,653 | 487 |
+| Bash | 20,995 | 7,396 | 6,745 | 457 |
 | AsciiDoc | 14,386 | 1,659 | 6,875 | 170 |
-| CHeader | 13,703 | 5,044 | 3,138 | 138 |
-| Meson | 6,394 | 52 | 700 | 29 |
+| CHeader | 13,704 | 5,044 | 3,138 | 138 |
+| Meson | 6,395 | 52 | 700 | 29 |
 
 ## Source
 
@@ -30,22 +30,22 @@ Total: **250,757** lines of code across **1280** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,276 · **Forks**: 1,464 · **Open issues**: 1,765 · **Contributors**: 887
+- **Stars**: 3,277 · **Forks**: 1,465 · **Open issues**: 1,765 · **Contributors**: 891
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2450 · **Open PRs**: 75 · **Closed issues**: 1375 · **Open issues**: 390 · **Commits**: 23673
+- **Releases**: 0 · **Merged PRs**: 2456 · **Open PRs**: 71 · **Closed issues**: 1376 · **Open issues**: 389 · **Commits**: 23686
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 33 | 32 | 8 | 8 | 106 |
-| last60d | 2026-10-23 | 0 | 73 | 37 | 16 | 13 | 227 |
-| 90d | 2026-09-23 | 0 | 124 | 45 | 22 | 15 | 370 |
-| last180d | 2026-06-25 | 0 | 245 | 54 | 54 | 24 | 760 |
-| 360d | 2025-12-27 | 0 | 610 | 60 | 127 | 51 | 2077 |
-| last720d | 2025-01-01 | 0 | 933 | 62 | 255 | 111 | 3510 |
+| 30d | 2026-11-23 | 0 | 39 | 27 | 6 | 7 | 119 |
+| last60d | 2026-10-24 | 0 | 76 | 33 | 17 | 12 | 240 |
+| 90d | 2026-09-24 | 0 | 130 | 41 | 23 | 14 | 383 |
+| last180d | 2026-06-26 | 0 | 251 | 50 | 55 | 23 | 773 |
+| 360d | 2025-12-28 | 0 | 614 | 56 | 127 | 50 | 2090 |
+| last720d | 2025-01-02 | 0 | 938 | 58 | 256 | 110 | 3523 |
 
 ## Improve this data
 
@@ -56,4 +56,4 @@ Install metadata for util-linux lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:45:48Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:55:51Z._
