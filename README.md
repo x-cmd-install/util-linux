@@ -30,22 +30,22 @@ Total: **250,943** lines of code across **1281** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,277 · **Forks**: 1,466 · **Open issues**: 1,766 · **Contributors**: 891
+- **Stars**: 3,276 · **Forks**: 1,468 · **Open issues**: 1,766 · **Contributors**: 891
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2456 · **Open PRs**: 72 · **Closed issues**: 1376 · **Open issues**: 390 · **Commits**: 23686
+- **Releases**: 0 · **Merged PRs**: 2456 · **Open PRs**: 76 · **Closed issues**: 1376 · **Open issues**: 390 · **Commits**: 23686
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 37 | 28 | 5 | 8 | 119 |
-| last60d | 2026-10-25 | 0 | 76 | 34 | 17 | 13 | 240 |
-| 90d | 2026-09-25 | 0 | 130 | 42 | 23 | 15 | 383 |
-| last180d | 2026-06-27 | 0 | 251 | 51 | 55 | 24 | 773 |
-| 360d | 2025-12-29 | 0 | 613 | 57 | 127 | 50 | 2090 |
-| last720d | 2025-01-03 | 0 | 938 | 59 | 256 | 111 | 3522 |
+| 30d | 2026-11-25 | 0 | 35 | 32 | 4 | 8 | 119 |
+| last60d | 2026-10-26 | 0 | 73 | 38 | 16 | 11 | 240 |
+| 90d | 2026-09-26 | 0 | 130 | 46 | 23 | 15 | 383 |
+| last180d | 2026-06-28 | 0 | 251 | 55 | 55 | 24 | 773 |
+| 360d | 2025-12-30 | 0 | 613 | 61 | 127 | 50 | 2090 |
+| last720d | 2025-01-04 | 0 | 938 | 63 | 256 | 111 | 3519 |
 
 ## Improve this data
 
@@ -56,4 +56,4 @@ Install metadata for util-linux lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:08:46Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:50:57Z._
