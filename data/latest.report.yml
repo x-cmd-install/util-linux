@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-24T06:07:37Z
+  collectedAt: 2026-12-25T05:49:49Z
 timeline:
   created: 2011-09-07
   lastCommit: 2026-12-22
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 3277
+  star: 3276
   watcher: 99
-  fork: 1466
+  fork: 1468
   release: 0
   contributor: 891
-  pullRequest: 3039
+  pullRequest: 3043
   issue: 1766
 language:
   C: 6869917
@@ -38,63 +38,63 @@ language:
 totalBytes: 8785101
 recent:
   last30d:
-    since: 2026-11-24
+    since: 2026-11-25
     release: 0
-    mergedPR: 37
-    openPR: 28
-    closedIssue: 5
+    mergedPR: 35
+    openPR: 32
+    closedIssue: 4
     openIssue: 8
     commit: 119
   last60d:
-    since: 2026-10-25
+    since: 2026-10-26
     release: 0
-    mergedPR: 76
-    openPR: 34
-    closedIssue: 17
-    openIssue: 13
+    mergedPR: 73
+    openPR: 38
+    closedIssue: 16
+    openIssue: 11
     commit: 240
   last90d:
-    since: 2026-09-25
+    since: 2026-09-26
     release: 0
     mergedPR: 130
-    openPR: 42
+    openPR: 46
     closedIssue: 23
     openIssue: 15
     commit: 383
   last180d:
-    since: 2026-06-27
+    since: 2026-06-28
     release: 0
     mergedPR: 251
-    openPR: 51
+    openPR: 55
     closedIssue: 55
     openIssue: 24
     commit: 773
   last360d:
-    since: 2025-12-29
+    since: 2025-12-30
     release: 0
     mergedPR: 613
-    openPR: 57
+    openPR: 61
     closedIssue: 127
     openIssue: 50
     commit: 2090
   last720d:
-    since: 2025-01-03
+    since: 2025-01-04
     release: 0
     mergedPR: 938
-    openPR: 59
+    openPR: 63
     closedIssue: 256
     openIssue: 111
-    commit: 3522
+    commit: 3519
 total:
   release: 0
   mergedPR: 2456
-  openPR: 72
+  openPR: 76
   closedIssue: 1376
   openIssue: 390
   commit: 23686
 ---
 path: /home/runner/.x-repo/github.com/util-linux/util-linux
-collectedAt: 2026-12-24T06:08:24Z
+collectedAt: 2026-12-25T05:50:36Z
 loc:
   C:
     code: 182356
