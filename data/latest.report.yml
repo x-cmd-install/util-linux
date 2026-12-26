@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-25T05:49:49Z
+  collectedAt: 2026-12-26T05:49:02Z
 timeline:
   created: 2011-09-07
   lastCommit: 2026-12-22
@@ -17,10 +17,10 @@ timeline:
 popularity:
   star: 3276
   watcher: 99
-  fork: 1468
+  fork: 1470
   release: 0
   contributor: 891
-  pullRequest: 3043
+  pullRequest: 3044
   issue: 1766
 language:
   C: 6869917
@@ -38,63 +38,63 @@ language:
 totalBytes: 8785101
 recent:
   last30d:
-    since: 2026-11-25
+    since: 2026-11-26
     release: 0
-    mergedPR: 35
+    mergedPR: 34
     openPR: 32
     closedIssue: 4
     openIssue: 8
     commit: 119
   last60d:
-    since: 2026-10-26
+    since: 2026-10-27
     release: 0
     mergedPR: 73
-    openPR: 38
+    openPR: 39
     closedIssue: 16
     openIssue: 11
     commit: 240
   last90d:
-    since: 2026-09-26
+    since: 2026-09-27
     release: 0
-    mergedPR: 130
-    openPR: 46
-    closedIssue: 23
+    mergedPR: 129
+    openPR: 47
+    closedIssue: 22
     openIssue: 15
     commit: 383
   last180d:
-    since: 2026-06-28
+    since: 2026-06-29
     release: 0
-    mergedPR: 251
-    openPR: 55
-    closedIssue: 55
+    mergedPR: 248
+    openPR: 56
+    closedIssue: 54
     openIssue: 24
     commit: 773
   last360d:
-    since: 2025-12-30
+    since: 2025-12-31
     release: 0
     mergedPR: 613
-    openPR: 61
-    closedIssue: 127
+    openPR: 62
+    closedIssue: 126
     openIssue: 50
     commit: 2090
   last720d:
-    since: 2025-01-04
+    since: 2025-01-05
     release: 0
     mergedPR: 938
-    openPR: 63
+    openPR: 64
     closedIssue: 256
     openIssue: 111
     commit: 3519
 total:
   release: 0
   mergedPR: 2456
-  openPR: 76
+  openPR: 77
   closedIssue: 1376
   openIssue: 390
   commit: 23686
 ---
 path: /home/runner/.x-repo/github.com/util-linux/util-linux
-collectedAt: 2026-12-25T05:50:36Z
+collectedAt: 2026-12-26T05:49:40Z
 loc:
   C:
     code: 182356
