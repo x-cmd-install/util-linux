@@ -30,41 +30,22 @@ Total: **250,943** lines of code across **1281** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,276 · **Forks**: 1,471 · **Open issues**: 1,772 · **Contributors**: 891
+- **Stars**: 3,278 · **Forks**: 1,472 · **Open issues**: 1,772 · **Contributors**: 891
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 2456 · **Open PRs**: 80 · **Closed issues**: 1380 · **Open issues**: 392 · **Commits**: 23686
+- **Releases**: 0 · **Merged PRs**: 2456 · **Open PRs**: 83 · **Closed issues**: 1381 · **Open issues**: 391 · **Commits**: 23686
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 34 | 35 | 8 | 10 | 55 |
-| last60d | 2026-10-28 | 0 | 73 | 42 | 20 | 13 | 201 |
-| 90d | 2026-09-28 | 0 | 128 | 50 | 26 | 17 | 372 |
-| last180d | 2026-06-30 | 0 | 246 | 59 | 58 | 26 | 745 |
-| 360d | 2026-01-01 | 0 | 610 | 65 | 130 | 52 | 2047 |
-| last720d | 2025-01-06 | 0 | 936 | 67 | 260 | 112 | 3519 |
-
-## Distribution status
-
-Reported by **982** distros on [repology.org](https://repology.org/project/util-linux). **336** are ✅ on the latest upstream release, **605** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.41.5` | 🪦 legacy |
-| Debian 14 | `2.41.5` | 🪦 legacy |
-| Debian 13 | `2.41.5` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.41.3` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.39.3` | ⚠️ outdated |
-| Arch | `2.42.4` | ✅ latest |
-| Homebrew | `2.42.4` | ✅ latest |
-| Fedora rawhide | `2.42.4` | ✅ latest |
-| Nix unstable | `2.42.4` | ✅ latest |
-| Void | `2.41.4` | ⚠️ outdated |
-| Alpine edge | `2.42.4` | ✅ latest |
-| openSUSE Tumbleweed | `2.42.4` | ✅ latest |
+| 30d | 2026-11-28 | 0 | 33 | 38 | 8 | 10 | 55 |
+| last60d | 2026-10-29 | 0 | 72 | 45 | 20 | 13 | 201 |
+| 90d | 2026-09-29 | 0 | 128 | 53 | 26 | 17 | 372 |
+| last180d | 2026-07-01 | 0 | 241 | 62 | 58 | 26 | 745 |
+| 360d | 2026-01-02 | 0 | 610 | 68 | 130 | 52 | 2047 |
+| last720d | 2025-01-07 | 0 | 935 | 70 | 260 | 112 | 3515 |
 
 ## Improve this data
 
@@ -75,4 +56,4 @@ Install metadata for util-linux lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:32:36Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:05:42Z._
