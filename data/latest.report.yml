@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:37:48Z
+  collectedAt: 2027-01-02T05:56:01Z
 timeline:
   created: 2011-09-07
   lastCommit: 2026-12-22
@@ -17,10 +17,10 @@ timeline:
 popularity:
   star: 3285
   watcher: 99
-  fork: 1479
+  fork: 1480
   release: 0
   contributor: 891
-  pullRequest: 3058
+  pullRequest: 3059
   issue: 1774
 language:
   C: 6869917
@@ -38,63 +38,63 @@ language:
 totalBytes: 8785101
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 24
+    mergedPR: 21
     openPR: 45
     closedIssue: 8
     openIssue: 12
     commit: 55
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
-    mergedPR: 65
-    openPR: 51
+    mergedPR: 62
+    openPR: 52
     closedIssue: 18
     openIssue: 14
     commit: 201
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 123
-    openPR: 60
+    openPR: 61
     closedIssue: 26
     openIssue: 19
     commit: 372
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 240
-    openPR: 69
-    closedIssue: 58
+    openPR: 70
+    closedIssue: 57
     openIssue: 28
     commit: 745
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 603
-    openPR: 74
+    openPR: 75
     closedIssue: 128
     openIssue: 54
     commit: 2047
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 932
-    openPR: 77
+    openPR: 78
     closedIssue: 258
     openIssue: 114
     commit: 3465
 total:
   release: 0
   mergedPR: 2456
-  openPR: 90
+  openPR: 91
   closedIssue: 1381
   openIssue: 393
   commit: 23686
 ---
 path: /home/runner/.x-repo/github.com/util-linux/util-linux
-collectedAt: 2027-01-01T06:38:21Z
+collectedAt: 2027-01-02T05:56:41Z
 loc:
   C:
     code: 182356
